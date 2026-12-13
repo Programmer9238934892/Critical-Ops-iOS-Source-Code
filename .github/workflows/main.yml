@@ -9,7 +9,7 @@ runs-on: macos-latest
 steps:
 - name: Checkout repository
 uses: actions/checkout@v4
-- name: Setup Theos (eğer Makefile kullanıyorsan)
+- name: Setup Theos
 run: |
 if [ -f "Makefile" ]; then
 brew install ldid xz
